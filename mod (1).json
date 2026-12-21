@@ -1,0 +1,14 @@
+{
+    "geode": "4.0.1",
+    "gd": {
+        "win": "2.2074",
+        "android": "2.2074",
+        "mac": "2.2074",
+        "ios": "2.2074"
+    },
+    "id": "lucas.simpleclickbot",
+    "name": "SimpleClickBot",
+    "version": "v1.0.0",
+    "developer": "lucas",
+    "description": "ClickBot simples para gravar e reproduzir cliques."
+}
